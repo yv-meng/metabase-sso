@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: Metabase 的 TOS 认证网关、访问审计与 webhook 事件入口；把仪表盘/问题/集合/数据库/告警/订阅/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: Metabase 的 TOS 认证网关、访问审计与 webhook 事件入口；把仪表盘/问题/集合/数据库/告警/订阅/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: Metabase 的 TOS 认证网关、访问审计与 webhook 事件入口；把仪表盘/问题/集合/数据库/告警/订阅/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: Metabase 的 TOS 认证网关、访问审计与 webhook 事件入口；把仪表盘/问题/集合/数据库/告警/订阅/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Metabase Analytics Hub"
+auth = "Awa"
+descript = "Metabase Analytics Hub: TOS-authenticated gateway, access audit and webhook event bridge for Metabase. Normalizes dashboard, question, collection, database, alert, subscription, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/metabase-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
