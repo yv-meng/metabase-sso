@@ -1,0 +1,22 @@
+[Unit]
+Description=Metabase Analytics Hub
+After=network.target
+
+[Service]
+Type=simple
+User=metabase-sso
+Group=metabase-sso
+ExecStart=/usr/local/metabase-sso/bin/metabase-sso
+Environment=DATA_DIR=/usr/local/metabase-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/metabase-sso/data /usr/local/metabase-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
